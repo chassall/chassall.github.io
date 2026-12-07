@@ -8,6 +8,15 @@ permalink: "/publications/"
 
 **Journal Articles**
 
+Girard, J. R., Bishop, A., & Hassall, C. D. (2026). Song Familiarity Relies on Evidence Accumulation. Psychophysiology, 63(8), e70370. [https://doi.org/10.1111/psyp.70370](https://doi.org/10.1111/psyp.70370)
+
+Hassall, C. D., Yan, Y., & Hunt, L. T. (2023). The neural correlates of continuous feedback processing. Psychophysiology, e14399. [https://doi.org/10.1111/psyp.14399](https://doi.org/10.1111/psyp.14399)
+
+Mushtaq, F., Welke, D., Gallagher, A., Pavlov, Y. G., Kouara, L., Bosch-Bayard, J., van den Bosch, J. J. F., Arvaneh, M., Bland, A. R., Chaumon, M., Borck, C., He, X., Luck, S. J., Machizawa, M. G., Pernet, C., Puce, A., 
+Segalowitz, S. J., Rogers, C., Awais, M., … Valdes-Sosa, P. (2024). One hundred years of EEG for brain and behaviour research. Nature Human Behaviour, 8(8), 1437–1443. [https://doi.org/10.1038/s41562-024-01941-5](https://doi.org/10.1038/s41562-024-01941-5)
+
+Yan, Y., Hunt, L. T., & Hassall, C. D. (2024). Reward positivity affects temporal interval production in a continuous timing task. Psychophysiology, 61(8), e14589. [https://doi.org/10.1111/psyp.14589](https://doi.org/10.1111/psyp.14589)
+
 Williams, C.C., Hassall, C.D., & Krigolson, O.E. (2023). Stabilizing expectations when shifting from analytical to intuitive reasoning: The role of prediction errors in reasoning. _Cortex_. [https://doi.org/10.1016/j.cortex.2023.02.005](https://doi.org/10.1016/j.cortex.2023.02.005 "https://doi.org/10.1016/j.cortex.2023.02.005")
 
 Hassall, C. D., Harley, J., Kolling, N., & Hunt, L. T. (2022). Temporal scaling of human scalp-recorded potentials. _PNAS, 119_ (43) e2214638119. [https://doi.org/10.1073/pnas.2214638119](https://doi.org/10.1073/pnas.2214638119 "https://doi.org/10.1073/pnas.2214638119")
