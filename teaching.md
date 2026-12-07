@@ -6,6 +6,20 @@ permalink: "/teaching/"
 ---
 ![Some small red berries near where I used to live](/images/berries.jpg)
 
+**Post-Secondary (Instructor)**
+
+PSYC 405: Cognitive Neuroscience, MacEwan University
+
+PSYC 377: Human Neuropsychology, MacEwan University
+
+PSYC 248: Cognitive Psychology, MacEwan University
+
+PSYC 212: Introduction to Research Methods in Psychology, MacEwan University
+
+PSYC 104: Introductory Psychology, MacEwan University
+
+COGS 200: Introduction to Cognitive Systems, UBC, 2011 (with [Rose-Marie Déchaine](http://linguistics.ubc.ca/persons/rose-marie-dechaine/) and [Christopher Mole](https://philosophy.ubc.ca/profile/christopher-mole/))
+
 **Post-Secondary (TA)**
 
 EPHE 380: Motor Control, University of Victoria, 2016-2018 (for [Olav Krigolson](http://www.olavkrigolson.com))
@@ -30,9 +44,6 @@ CPSC 213: Introduction to Computer Systems, UBC, 2010 (for [Tamara Munzner](http
 
 COGS 401: Seminar in Cognitive Systems, UBC, 2010 (for [Lawrence Ward](http://psych.ubc.ca/persons/lawrence-ward/) and Eric Vatikiotis-Bateson)
 
-**Post-Secondary (Instructor)**
-
-COGS 200: Introduction to Cognitive Systems, UBC, 2011 (with [Rose-Marie Déchaine](http://linguistics.ubc.ca/persons/rose-marie-dechaine/) and [Christopher Mole](https://philosophy.ubc.ca/profile/christopher-mole/))
 
 **Secondary**
 
